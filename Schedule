@@ -1,0 +1,11 @@
+name: Monday Research
+
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -X POST -H "Content-Type: application/json" -d '{"message":"Research psychology trends for HR and talent development"}' https://endpoint-24b5fa74-deae-4d46-8250-443a06a09292.agentbase-runtime.aiplatform.vngcloud.vn/invocations
