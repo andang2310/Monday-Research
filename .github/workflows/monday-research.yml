@@ -1,0 +1,24 @@
+name: Psychology Research Report
+
+on:
+  # Monday 8:00 AM UTC
+  schedule:
+    - cron: '0 8 * * 1'
+
+  # Manual trigger for testing
+  workflow_dispatch:
+
+jobs:
+  research-report:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Psychology Research Report
+        run: |
+          curl -X POST \
+            -H "Content-Type: application/json" \
+            -d '{
+              "message": "Research psychology trends for HR and talent development",
+              "is_monday": true
+            }' \
+            https://endpoint-24b5fa74-deae-4d46-8250-443a06a09292.agentbase-runtime.aiplatform.vngcloud.vn/invocations
