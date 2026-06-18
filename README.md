@@ -142,12 +142,12 @@ curl -X POST ... (same as Option 1)
 
 ```env
 # Telegram
-TELEGRAM_BOT_TOKEN=8973554297:AAFm7Rh8e7Rr0tz5aXJxbNiC0VumeaWIfDA
-TELEGRAM_USER_ID=8299288537
+TELEGRAM_BOT_TOKEN=xxx
+TELEGRAM_USER_ID=xxx
 
 # GreenNode (auto-injected by runtime)
-GREENNODE_CLIENT_ID=dd41e580-ad72-45a4-bb54-9f160eeb8a0c
-GREENNODE_CLIENT_SECRET=cd355e22-b5d9-4f6a-a897-5a7dd5dbdcde
+GREENNODE_CLIENT_ID=xxx
+GREENNODE_CLIENT_SECRET=xxx
 ```
 
 ### GitHub Actions Schedule
